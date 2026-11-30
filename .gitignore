@@ -17,3 +17,8 @@ logs/
 .vscode/
 .idea/
 *.sublime-*
+
+# single files
+
+feedback.md
+feedbackAntwort.md
